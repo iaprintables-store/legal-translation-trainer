@@ -1,0 +1,188 @@
+{
+ "day": 7,
+ "title": "القانون الواجب التطبيق وتسوية المنازعات والأحكام العامة",
+ "steps": [
+  {
+   "type": "lesson",
+   "title": "القانون الواجب التطبيق والاختصاص",
+   "body": [
+    "**Governing law** = **القانون الواجب التطبيق**. **Jurisdiction** = **الاختصاص القضائي**.",
+    "**This Contract shall be governed by and construed in accordance with the laws of the Arab Republic of Egypt** = **يخضع هذا العقد ويُفسَّر وفقًا لقوانين جمهورية مصر العربية**.",
+    "**Construed** = **يُفسَّر**. **In accordance with** = **وفقًا لـ**."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "Governing law تعني:",
+   "options": [
+    "القانون الواجب التطبيق",
+    "قانون الحاكم",
+    "قانون الحكومة",
+    "قانون الإدارة"
+   ],
+   "answer": 0,
+   "why": "governing law هو القانون اللي بيحكم العقد."
+  },
+  {
+   "type": "mcq",
+   "q": "ترجم: يخضع هذا العقد لقوانين جمهورية مصر العربية.",
+   "options": [
+    "This Contract is under Egypt.",
+    "The laws of Egypt govern perhaps this Contract.",
+    "This Contract shall be governed by the laws of the Arab Republic of Egypt.",
+    "This Contract may be governed by Egypt maybe."
+   ],
+   "answer": 2,
+   "why": "shall be governed by للإلزام (يخضع)، و laws of the Arab Republic of Egypt هي الصياغة الرسمية."
+  },
+  {
+   "type": "lesson",
+   "title": "التحكيم والمحاكم",
+   "body": [
+    "**Dispute** = **نزاع**. **Arbitration** = **التحكيم**. **Courts** = **المحاكم**. **Exclusive jurisdiction** = **الاختصاص الحصري**.",
+    "**Any dispute arising out of or in connection with this Contract shall be finally settled by arbitration** = **أي نزاع ينشأ عن هذا العقد أو يتعلق به يُسوّى نهائيًا عن طريق التحكيم**.",
+    "**Arising out of or in connection with** = **ينشأ عن أو يتعلق بـ**."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "Arbitration تعني:",
+   "options": [
+    "الاستئناف",
+    "الوساطة غير الملزمة",
+    "التحكيم",
+    "القضاء المستعجل"
+   ],
+   "answer": 2,
+   "why": "arbitration هو تحكيم خاص ملزم، مختلف عن court وعن mediation."
+  },
+  {
+   "type": "mcq",
+   "q": "Arising out of or in connection with تعني:",
+   "options": [
+    "ينتهي في أو بسبب",
+    "يظهر خارج",
+    "ينشأ عن أو يتعلق بـ",
+    "يخرج من أو يتصل بـ"
+   ],
+   "answer": 2,
+   "why": "صيغة معتادة تغطي كل النزاعات المتعلقة بالعقد."
+  },
+  {
+   "type": "lesson",
+   "title": "الإخطارات والاتفاق الكامل",
+   "body": [
+    "**Notices** = **الإخطارات**. **Entire agreement** = **الاتفاق الكامل** (العقد هو كل ما اتفقنا عليه).",
+    "**This Contract constitutes the entire agreement between the Parties** = **يمثل هذا العقد الاتفاق الكامل بين الطرفين**.",
+    "**Amendment** = **تعديل**. **In writing and signed by both Parties** = **كتابةً وموقعًا من الطرفين**.",
+    "**Constitutes** = **يمثل / يشكل**."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "Entire agreement تعني:",
+   "options": [
+    "الاتفاق الكامل",
+    "الاتفاق الشفوي",
+    "اتفاق المحاماة",
+    "الاتفاق المبدئي"
+   ],
+   "answer": 0,
+   "why": "entire agreement clause بتقول إن العقد المكتوب هو كل الاتفاق وبيلغي أي اتفاق سابق."
+  },
+  {
+   "type": "mcq",
+   "q": "Amendments must be in writing تعني:",
+   "options": [
+    "تُمنع التعديلات تمامًا",
+    "قد تكون التعديلات شفوية",
+    "تكون التعديلات اختيارية",
+    "يجب أن تكون التعديلات كتابةً"
+   ],
+   "answer": 3,
+   "why": "must = يجب. in writing = كتابةً."
+  },
+  {
+   "type": "lesson",
+   "title": "التنازل وقابلية التجزئة",
+   "body": [
+    "**Waiver** = **التنازل عن حق**. **No waiver** = **عدم اعتبار التسامح تنازلًا**. **Severability** = **قابلية الأحكام للتجزئة**.",
+    "**Failure to enforce any provision shall not constitute a waiver of any right** = **لا يعتبر التراخي في إنفاذ أي حكم تنازلًا عن أي حق**.",
+    "**If any provision is held invalid, the remaining provisions shall remain in full force and effect** = **إذا حُكم ببطلان أي نص، تظل باقي النصوص سارية ونافذة بالكامل**."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "Waiver تعني:",
+   "options": [
+    "التنازل عن حق",
+    "تأجيل",
+    "مهلة قانونية",
+    "إعفاء ضريبي"
+   ],
+   "answer": 0,
+   "why": "waiver = تنازل طوعي عن حق."
+  },
+  {
+   "type": "mcq",
+   "q": "Remain in full force and effect تعني:",
+   "options": [
+    "تتعدل تلقائيًا",
+    "تظل سارية ونافذة بالكامل",
+    "تُعلق مؤقتًا",
+    "تُلغى بالكامل"
+   ],
+   "answer": 1,
+   "why": "in full force and effect = ساري ونافذ."
+  },
+  {
+   "type": "translate",
+   "title": "مهمة الترجمة",
+   "prompt": "This Contract shall be governed by and construed in accordance with the laws of the Arab Republic of Egypt.",
+   "direction": "en-ar",
+   "hint": "فكّر: construed ما معناها؟",
+   "model": "يخضع هذا العقد ويُفسَّر وفقًا لقوانين جمهورية مصر العربية.",
+   "checks": [
+    {
+     "label": "يخضع",
+     "any": [
+      "يخضع",
+      "يحكم"
+     ]
+    },
+    {
+     "label": "ويُفسَّر / ويفسر",
+     "any": [
+      "يفسر",
+      "يُفسَّر",
+      "يفسَّر",
+      "ويفسر"
+     ]
+    },
+    {
+     "label": "وفقًا / طبقًا لـ",
+     "any": [
+      "وفقا",
+      "وفقًا",
+      "طبقا",
+      "طبقًا"
+     ]
+    },
+    {
+     "label": "قوانين",
+     "any": [
+      "قوانين",
+      "لقوانين"
+     ]
+    },
+    {
+     "label": "جمهورية مصر العربية",
+     "any": [
+      "جمهورية مصر العربية"
+     ]
+    }
+   ],
+   "why": "governed by = يخضع، construed = يُفسَّر، in accordance with = وفقًا لـ."
+  }
+ ]
+}

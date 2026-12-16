@@ -1,0 +1,189 @@
+{
+ "day": 3,
+ "title": "عقد الإيجار (2): الضمان والتجديد والإخلاء",
+ "steps": [
+  {
+   "type": "lesson",
+   "title": "مبلغ التأمين (الضمان)",
+   "body": [
+    "**Security deposit** = **مبلغ التأمين** (أو **مبلغ الضمان**). **Refund** = **يرد**. **Deduct** = **يخصم**.",
+    "**The Lessor shall refund the Security Deposit upon handover of the Premises** = **يلتزم المؤجر برد مبلغ التأمين عند تسليم العين المؤجرة**.",
+    "**Normal wear and tear** = **الاستهلاك العادي**. **Damage beyond normal wear and tear** = **تلف يتجاوز الاستهلاك العادي**."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "Security deposit في عقد الإيجار تعني:",
+   "options": [
+    "وديعة بنكية",
+    "إيداع أمني",
+    "مبلغ التأمين",
+    "رسوم الحراسة"
+   ],
+   "answer": 2,
+   "why": "security deposit هو مبلغ بيدفعه المستأجر ضمانًا لالتزاماته ويُرد له بعد التسليم."
+  },
+  {
+   "type": "mcq",
+   "q": "ترجم: يخصم المؤجر من مبلغ التأمين قيمة أي تلف يتجاوز الاستهلاك العادي.",
+   "options": [
+    "The Lessor shall deduct all the Security Deposit without reason.",
+    "The Lessor deducts the rent from the damage.",
+    "The Lessee deducts the Security Deposit.",
+    "The Lessor may deduct from the Security Deposit the cost of any damage beyond normal wear and tear."
+   ],
+   "answer": 3,
+   "why": "deduct وفيها حق للمؤجر (may). وbeyond normal wear and tear هي الصياغة المعتادة لـ \"يتجاوز الاستهلاك العادي\"."
+  },
+  {
+   "type": "lesson",
+   "title": "التجديد",
+   "body": [
+    "**Renewal** = **التجديد**. **Automatically renewed** = **يتجدد تلقائيًا**. **For a like period** = **لمدة مماثلة**.",
+    "**This Contract shall be automatically renewed for a like period unless either party gives the other written notice at least thirty (30) days prior to expiry** = **يتجدد هذا العقد تلقائيًا لمدة مماثلة ما لم يخطر أحد الطرفين الآخر كتابةً قبل انتهائه بثلاثين (30) يومًا على الأقل**.",
+    "**Unless** = **ما لم**. **At least** = **على الأقل**. **Prior to** = **قبل**."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "Unless either party gives written notice تعني:",
+   "options": [
+    "بعد أن يخطر أحد الطرفين",
+    "ما لم يخطر أحد الطرفين الآخر كتابةً",
+    "إذا أخطر الطرفان معًا كتابةً",
+    "حتى لو أخطر أحد الطرفين"
+   ],
+   "answer": 1,
+   "why": "unless = ما لم (الاستثناء). either party = أحد الطرفين."
+  },
+  {
+   "type": "mcq",
+   "q": "At least thirty (30) days prior to expiry تعني:",
+   "options": [
+    "في خلال ثلاثين يومًا من الانتهاء",
+    "بعد الانتهاء بثلاثين يومًا على الأكثر",
+    "قبل الانتهاء بثلاثين يومًا على الأكثر",
+    "قبل الانتهاء بثلاثين يومًا على الأقل"
+   ],
+   "answer": 3,
+   "why": "at least = على الأقل، prior to = قبل. الفرق بين على الأقل وعلى الأكثر يغيّر الميعاد القانوني."
+  },
+  {
+   "type": "lesson",
+   "title": "الإخلال والفسخ",
+   "body": [
+    "**Breach** = **الإخلال**. **Material breach** = **إخلال جوهري**. **Terminate** = **يفسخ / ينهي**. **Cure** = **تدارك / تصحيح**.",
+    "**If the Lessee commits a material breach and fails to cure it within 15 days of written notice, the Lessor may terminate this Contract** = **إذا ارتكب المستأجر إخلالًا جوهريًا ولم يتداركه خلال 15 يومًا من الإخطار الكتابي، جاز للمؤجر فسخ هذا العقد**.",
+    "**Without prejudice to** = **مع عدم الإخلال بـ** (مثلًا: دون الإخلال بحق المؤجر في التعويض)."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "Material breach تعني:",
+   "options": [
+    "إخلال شكلي",
+    "خرق مؤقت",
+    "إخلال جوهري",
+    "إخلال مادي ملموس بالأثاث"
+   ],
+   "answer": 2,
+   "why": "material في القانون تعني جوهري (له أثر مهم)، مش مادي."
+  },
+  {
+   "type": "mcq",
+   "q": "Without prejudice to تعني:",
+   "options": [
+    "من غير تحيّز",
+    "رغمًا عن",
+    "مع عدم الإخلال بـ",
+    "بسبب التحيّز"
+   ],
+   "answer": 2,
+   "why": "without prejudice to = مع عدم الإخلال بحق أو حكم تاني. مش علاقة بالتحيّز."
+  },
+  {
+   "type": "lesson",
+   "title": "الإخلاء والتسليم",
+   "body": [
+    "**Vacate** = **يُخلي**. **Eviction** = **الإخلاء / الطرد**. **Handover** = **التسليم**. **Deliver up vacant possession** = **يسلّم العين خالية**.",
+    "**Upon expiry or termination, the Lessee shall vacate the Premises and deliver them to the Lessor in good condition** = **عند انتهاء العقد أو فسخه، يلتزم المستأجر بإخلاء العين المؤجرة وتسليمها للمؤجر بحالة جيدة**."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "Upon expiry or termination تعني:",
+   "options": [
+    "قبل انتهاء العقد أو فسخه",
+    "رغم انتهاء العقد أو فسخه",
+    "بدلًا من انتهاء العقد أو فسخه",
+    "عند انتهاء العقد أو فسخه"
+   ],
+   "answer": 3,
+   "why": "upon = عند / بمجرد. وexpiry = انتهاء المدة، termination = الفسخ أو الإنهاء."
+  },
+  {
+   "type": "mcq",
+   "q": "ترجم: يلتزم المستأجر بإخلاء العين المؤجرة عند انتهاء العقد.",
+   "options": [
+    "The Lessee shall vacate the Premises upon expiry of this Contract.",
+    "The Lessee may vacate the Premises after this Contract.",
+    "The Lessor shall vacate the Premises upon expiry.",
+    "The Lessee will perhaps leave the building soon."
+   ],
+   "answer": 0,
+   "why": "shall لنقل الإلزام، vacate = يخلي، upon expiry = عند الانتهاء."
+  },
+  {
+   "type": "translate",
+   "title": "مهمة الترجمة",
+   "prompt": "يتجدد هذا العقد تلقائيًا لمدة مماثلة ما لم يخطر أحد الطرفين الآخر كتابةً قبل انتهائه بثلاثين يومًا على الأقل.",
+   "direction": "ar-en",
+   "hint": "فكّر: ما لم = unless، على الأقل = at least",
+   "model": "This Contract shall be automatically renewed for a like period unless either party gives the other written notice at least thirty days prior to its expiry.",
+   "checks": [
+    {
+     "label": "shall be automatically renewed",
+     "any": [
+      "automatically renewed",
+      "renewed automatically",
+      "renew automatically",
+      "automatically renew"
+     ]
+    },
+    {
+     "label": "for a like/similar period",
+     "any": [
+      "like period",
+      "similar period",
+      "same period",
+      "equal period"
+     ]
+    },
+    {
+     "label": "unless",
+     "any": [
+      "unless"
+     ]
+    },
+    {
+     "label": "either party",
+     "any": [
+      "either party",
+      "one of the parties",
+      "any party"
+     ]
+    },
+    {
+     "label": "at least thirty (30) days prior to",
+     "any": [
+      "at least thirty",
+      "at least 30",
+      "not less than thirty",
+      "not less than 30"
+     ]
+    }
+   ],
+   "why": "unless بتنقل \"ما لم\"، و at least thirty days prior to بتنقل \"على الأقل ثلاثين يومًا قبل\"."
+  }
+ ]
+}

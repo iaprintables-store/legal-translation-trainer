@@ -1,0 +1,189 @@
+{
+ "day": 4,
+ "title": "عقد البيع: الثمن والتسليم والضمان",
+ "steps": [
+  {
+   "type": "lesson",
+   "title": "البائع والمشتري والثمن",
+   "body": [
+    "**Seller** = **البائع**. **Buyer / Purchaser** = **المشتري**. **Price** = **الثمن**. **Goods** = **البضاعة / المبيع**.",
+    "**The Buyer shall pay the Price to the Seller** = **يلتزم المشتري بدفع الثمن للبائع**.",
+    "في عقود بيع العقارات: **Property** = **العقار**. وفي الأموال المنقولة: **Goods** = **البضائع**."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "Purchaser تعني:",
+   "options": [
+    "المشتري",
+    "الضامن",
+    "البائع",
+    "الوسيط"
+   ],
+   "answer": 0,
+   "why": "Purchaser و Buyer نفس المعنى: المشتري. Seller هو البائع."
+  },
+  {
+   "type": "mcq",
+   "q": "ترجم: يلتزم المشتري بدفع الثمن عند التسليم.",
+   "options": [
+    "The Buyer will perhaps pay the price at delivery.",
+    "The Buyer shall pay the Price upon delivery.",
+    "The Seller shall pay the Price upon delivery.",
+    "The Buyer may pay the Price upon delivery."
+   ],
+   "answer": 1,
+   "why": "الدافع هو المشتري (Buyer)، والالتزام = shall، وعند التسليم = upon delivery."
+  },
+  {
+   "type": "lesson",
+   "title": "التسليم ونقل الملكية",
+   "body": [
+    "**Delivery** = **التسليم**. **Title** = **الملكية** (في سياق البيع). **Title passes** = **تنتقل الملكية**. **Risk** = **تبعة الهلاك**.",
+    "**Title to the Goods shall pass to the Buyer upon full payment of the Price** = **تنتقل ملكية البضاعة إلى المشتري عند سداد الثمن بالكامل**.",
+    "تنبيه: **title** هنا مش \"عنوان\"، دي الملكية."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "Title to the Goods تعني:",
+   "options": [
+    "اسم البضاعة",
+    "ملكية البضاعة",
+    "وصف البضاعة",
+    "عنوان البضاعة"
+   ],
+   "answer": 1,
+   "why": "في البيع title = حق الملكية، مش عنوان."
+  },
+  {
+   "type": "mcq",
+   "q": "Upon full payment of the Price تعني:",
+   "options": [
+    "في حال عدم سداد الثمن",
+    "بعد سداد جزء من الثمن",
+    "قبل سداد الثمن",
+    "عند سداد الثمن بالكامل"
+   ],
+   "answer": 3,
+   "why": "full payment = سداد كامل. upon = عند."
+  },
+  {
+   "type": "lesson",
+   "title": "الضمان والعيوب",
+   "body": [
+    "**Warranty** = **الضمان**. **Defects** = **العيوب**. **Free from defects** = **خالية من العيوب**.",
+    "**The Seller warrants that the Goods are free from any defects and free from any encumbrance** = **يضمن البائع أن البضاعة خالية من أي عيوب ومن أي حقوق للغير عليها**.",
+    "**Encumbrance** = **عبء أو حق عيني للغير** (زي رهن أو حجز) على المبيع.",
+    "**Warrants** هنا فعل: **يضمن / يكفل**."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "The Seller warrants that تعني:",
+   "options": [
+    "يضمن البائع أن",
+    "يعد البائع بأن ربما",
+    "يحذر البائع من أن",
+    "يفترض البائع أن"
+   ],
+   "answer": 0,
+   "why": "warrant = يضمن ويكفل. ولا علاقة بالتحذير."
+  },
+  {
+   "type": "mcq",
+   "q": "Encumbrance تعني:",
+   "options": [
+    "عيب في التصنيع",
+    "حق عيني للغير على المبيع (كالرهن)",
+    "تأخير في التسليم",
+    "مصروفات الشحن"
+   ],
+   "answer": 1,
+   "why": "encumbrance أعباء قانونية على الملك زي الرهن أو الحجز، مش عيب مادي."
+  },
+  {
+   "type": "lesson",
+   "title": "التحمّل والتبعات",
+   "body": [
+    "**Bear** = **يتحمل**. **Costs and expenses** = **التكاليف والمصروفات**. **Shipping** = **الشحن**.",
+    "**The Seller shall bear all costs of delivery to the Buyer's warehouse** = **يتحمل البائع جميع تكاليف التسليم حتى مخزن المشتري**.",
+    "**Bear** هنا مش \"دب\"، دي \"يتحمل\"."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "ترجم: يتحمل البائع مصروفات الشحن.",
+   "options": [
+    "The Seller may bear shipping costs.",
+    "The Seller will carry the bear costs.",
+    "The Buyer shall bear the shipping costs.",
+    "The Seller shall bear the shipping costs."
+   ],
+   "answer": 3,
+   "why": "bear = يتحمل. shall لنقل الإلزام، والمتحمل هو البائع."
+  },
+  {
+   "type": "mcq",
+   "q": "ترجم لـ: Buyer shall inspect the Goods upon delivery.",
+   "options": [
+    "سوف يفحص البائع البضاعة",
+    "يلتزم المشتري بفحص البضاعة عند التسليم",
+    "يجوز للمشتري الفحص قبل الشراء",
+    "قد يفحص المشتري البضاعة بعد التسليم"
+   ],
+   "answer": 1,
+   "why": "shall = يلتزم. inspect = يفحص. upon delivery = عند التسليم."
+  },
+  {
+   "type": "translate",
+   "title": "مهمة الترجمة",
+   "prompt": "Title to the Goods shall pass to the Buyer upon full payment of the Price.",
+   "direction": "en-ar",
+   "hint": "فكّر: title هنا يعني إيه؟",
+   "model": "تنتقل ملكية البضاعة إلى المشتري عند سداد الثمن بالكامل.",
+   "checks": [
+    {
+     "label": "ملكية البضاعة",
+     "any": [
+      "ملكية البضاعة",
+      "ملكية البضائع",
+      "ملكية المبيع"
+     ]
+    },
+    {
+     "label": "تنتقل / تؤول",
+     "any": [
+      "تنتقل",
+      "تؤول",
+      "تنتقل ملكية"
+     ]
+    },
+    {
+     "label": "إلى المشتري",
+     "any": [
+      "المشتري"
+     ]
+    },
+    {
+     "label": "عند / بمجرد",
+     "any": [
+      "عند",
+      "بمجرد",
+      "فور"
+     ]
+    },
+    {
+     "label": "سداد/دفع الثمن بالكامل",
+     "any": [
+      "بالكامل",
+      "كاملًا",
+      "كاملا",
+      "كامل"
+     ]
+    }
+   ],
+   "why": "title = الملكية (مش العنوان)، pass = تنتقل، upon = عند، full payment = السداد الكامل."
+  }
+ ]
+}

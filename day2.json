@@ -1,0 +1,184 @@
+{
+ "day": 2,
+ "title": "عقد الإيجار (1): الأطراف والأجرة والمدة",
+ "steps": [
+  {
+   "type": "lesson",
+   "title": "الأطراف والعين المؤجرة",
+   "body": [
+    "**Premises** = **العين المؤجرة** (الشقة أو المحل). مش \"المباني\".",
+    "**Lessor** المؤجِّر، **Lessee** المستأجِر، وممكن **Landlord / Tenant** في نفس المعنى.",
+    "**Residential purposes** = **لأغراض السكنى**. و**commercial purposes** = **لأغراض تجارية**."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "Premises في عقد الإيجار تعني:",
+   "options": [
+    "الافتراضات",
+    "المقدمات",
+    "العين المؤجرة",
+    "المباني الحكومية"
+   ],
+   "answer": 2,
+   "why": "في العقود الإيجارية premises هي المكان المؤجَّر نفسه. الكلمة العادية \"مقدمات\" غير مقصودة هنا."
+  },
+  {
+   "type": "mcq",
+   "q": "إيه أنسب ترجمة لـ: The Premises shall be used for residential purposes only.",
+   "options": [
+    "ستُستخدم المباني للسكن فقط ربما",
+    "قد تُستعمل العين المؤجرة للسكن",
+    "يستعمل المؤجر العين لأغراض سكنية",
+    "تُستخدم العين المؤجرة لأغراض السكنى فقط"
+   ],
+   "answer": 3,
+   "why": "shall بتنقل الإلزام (تُستخدم فقط لهذا الغرض)، و only بتنقل القصر."
+  },
+  {
+   "type": "lesson",
+   "title": "الأجرة",
+   "body": [
+    "**Rent** = **الأجرة**. وللدفع: **payable monthly in advance** = **تُدفع شهريًا مقدمًا**، و**in arrears** = **بعد انتهاء الفترة**.",
+    "**Late payment** = **التأخر في السداد**. و**instalment** = **قسط**.",
+    "**The Lessee shall pay the Lessor a monthly rent of EGP 5,000** = **يلتزم المستأجر بأن يؤدي للمؤجر أجرة شهرية قدرها خمسة آلاف جنيه مصري**."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "Payable monthly in advance تعني:",
+   "options": [
+    "تُدفع شهريًا بعد انتهاء الشهر",
+    "تُدفع شهريًا مقدمًا",
+    "تُدفع شهريًا بالتقسيط الإجباري",
+    "تُدفع كل شهر إذا أمكن"
+   ],
+   "answer": 1,
+   "why": "in advance = مقدمًا (قبل الفترة). عكسها in arrears."
+  },
+  {
+   "type": "mcq",
+   "q": "ترجم: يلتزم المستأجر بسداد الأجرة في موعدها.",
+   "options": [
+    "The Lessor shall pay the rent on its due date.",
+    "The Lessee will perhaps pay the rent on time.",
+    "The Lessee shall pay the rent on its due date.",
+    "The Lessee may pay the rent on its due date."
+   ],
+   "answer": 2,
+   "why": "الالتزام = shall. والمستأجر هو اللي بيدفع الأجرة، مش المؤجر."
+  },
+  {
+   "type": "lesson",
+   "title": "المدة",
+   "body": [
+    "**Term** = **مدة العقد**. **Effective Date** = **تاريخ سريان العقد**. **Commence** = **تبدأ**، **expire** = **تنتهي**.",
+    "**This Contract shall commence on 1 January 2027 and shall expire on 31 December 2027** = **يبدأ هذا العقد في 1 يناير 2027 وينتهي في 31 ديسمبر 2027**.",
+    "تنبيه: **term** في العقد تعني \"مدة\" وكمان ممكن تعني \"شرط\" (terms and conditions = الشروط والأحكام). السياق يحدد."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "Term of this Contract تعني غالبًا:",
+   "options": [
+    "نهاية هذا العقد",
+    "مدة هذا العقد",
+    "مصطلح هذا العقد",
+    "محطة هذا العقد"
+   ],
+   "answer": 1,
+   "why": "في سياق المدة (commence / expire) term = مدة. وفي terms and conditions تعني الشروط."
+  },
+  {
+   "type": "mcq",
+   "q": "ترجم: ينتهي هذا العقد في 31 ديسمبر 2027.",
+   "options": [
+    "This Contract may expire on 31 December 2027.",
+    "This Contract is finishing on 31 December 2027.",
+    "This Contract shall expire on 31 December 2027.",
+    "This Contract expires perhaps on 31 December 2027."
+   ],
+   "answer": 2,
+   "why": "في العقود الصياغة الرسمية shall expire. may بتحولها لاحتمال."
+  },
+  {
+   "type": "lesson",
+   "title": "التأجير من الباطن والتنازل",
+   "body": [
+    "**Sublet** = **التأجير من الباطن**. **Assign** = **التنازل عن العقد** (نقل حقوق العقد لشخص تاني).",
+    "**The Lessee shall not sublet the Premises or assign this Contract without the Lessor's prior written consent** = **لا يجوز للمستأجر التأجير من الباطن أو التنازل عن هذا العقد دون موافقة كتابية مسبقة من المؤجر**.",
+    "**prior written consent** = **موافقة كتابية مسبقة**. و**without** = **دون**."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "Sublet تعني:",
+   "options": [
+    "التأجير بسعر أقل",
+    "تجديد الإيجار",
+    "إنهاء الإيجار",
+    "التأجير من الباطن"
+   ],
+   "answer": 3,
+   "why": "sublet هو إن المستأجر يؤجر العين لطرف ثالث. ده شيء بيتمنعه العقد غالبًا."
+  },
+  {
+   "type": "mcq",
+   "q": "Prior written consent معناها:",
+   "options": [
+    "اعتراض كتابي مسبق",
+    "موافقة كتابية مسبقة",
+    "إخطار كتابي لاحق",
+    "موافقة شفوية لاحقة"
+   ],
+   "answer": 1,
+   "why": "prior = مسبقة، written = كتابية، consent = موافقة."
+  },
+  {
+   "type": "translate",
+   "title": "مهمة الترجمة",
+   "prompt": "لا يجوز للمستأجر التأجير من الباطن دون موافقة كتابية مسبقة من المؤجر.",
+   "direction": "ar-en",
+   "hint": "فكّر: لا يجوز = shall not",
+   "model": "The Lessee shall not sublet the Premises without the Lessor's prior written consent.",
+   "checks": [
+    {
+     "label": "The Lessee (أو Tenant)",
+     "any": [
+      "lessee",
+      "tenant"
+     ]
+    },
+    {
+     "label": "shall not (المنع)",
+     "any": [
+      "shall not"
+     ]
+    },
+    {
+     "label": "sublet",
+     "any": [
+      "sublet",
+      "sub-let"
+     ]
+    },
+    {
+     "label": "without ... prior written consent",
+     "any": [
+      "prior written consent",
+      "prior written approval",
+      "written prior consent"
+     ]
+    },
+    {
+     "label": "the Lessor/Landlord",
+     "any": [
+      "lessor",
+      "landlord"
+     ]
+    }
+   ],
+   "why": "المنع في العقود: shall not. و prior written consent هي الصياغة المعتادة لـ \"موافقة كتابية مسبقة\"."
+  }
+ ]
+}

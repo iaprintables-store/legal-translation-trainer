@@ -1,0 +1,193 @@
+{
+ "day": 6,
+ "title": "المسؤولية والتعويض والقوة القاهرة",
+ "steps": [
+  {
+   "type": "lesson",
+   "title": "المسؤولية والتعويض",
+   "body": [
+    "**Liable** = **مسؤول**. **Liability** = **المسؤولية**. **Damages** = **تعويضات**.",
+    "تنبيه: **damages** (بالجمع) = **تعويضات**. أما **damage** (مفرد) = **ضرر / تلف**.",
+    "**The Contractor shall be liable for any damages caused by his breach** = **يكون المقاول مسؤولًا عن أي تعويضات تنشأ عن إخلاله**."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "Damages (بالجمع) في العقود تعني:",
+   "options": [
+    "غرامات جنائية",
+    "أضرار مادية فقط",
+    "تعويضات",
+    "تلفيات"
+   ],
+   "answer": 2,
+   "why": "damages بالجمع في القانون = مبالغ التعويض. damage مفرد = الضرر."
+  },
+  {
+   "type": "mcq",
+   "q": "ترجم: يكون البائع مسؤولًا عن أي ضرر ناتج عن إخلاله.",
+   "options": [
+    "The Seller may be liable for any damage perhaps.",
+    "The Seller will damage the Buyer.",
+    "The Seller shall be liable for any damage resulting from his breach.",
+    "The Buyer shall be liable for the Seller's breach."
+   ],
+   "answer": 2,
+   "why": "shall be liable for = يكون مسؤولًا عن. resulting from = ناتج عن."
+  },
+  {
+   "type": "lesson",
+   "title": "يعوّض ويُبرئ الذمة",
+   "body": [
+    "**Indemnify** = **يعوّض** (عن خسارة أو مطالبة). **Hold harmless** = **يُخلي مسؤولية الطرف الآخر**.",
+    "**The Lessee shall indemnify and hold the Lessor harmless from any claims** = **يلتزم المستأجر بتعويض المؤجر وإخلاء مسؤوليته عن أي مطالبات**.",
+    "**Claim** = **مطالبة / دعوى**. **Loss** = **خسارة**."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "Indemnify تعني:",
+   "options": [
+    "يُدين",
+    "يؤمّن ضد الحريق فقط",
+    "يعوّض",
+    "يتجاهل"
+   ],
+   "answer": 2,
+   "why": "indemnify = يعوّض عن خسارة أو مطالبة. مش يدين (convict)."
+  },
+  {
+   "type": "mcq",
+   "q": "Hold harmless تعني:",
+   "options": [
+    "يُمسك بالضرر",
+    "يمنع الضرر فقط",
+    "يُخلي مسؤولية الطرف الآخر",
+    "يحبس المتضرر"
+   ],
+   "answer": 2,
+   "why": "hold harmless = لا يحمّل الطرف الآخر مسؤولية الخسارة، ويتحملها بدلًا منه."
+  },
+  {
+   "type": "lesson",
+   "title": "القوة القاهرة",
+   "body": [
+    "**Force majeure** = **القوة القاهرة**. هي حدث خارج السيطرة (زلزال، حرب، قرار حكومي) يعطّل الالتزام.",
+    "**Neither party shall be liable for failure to perform due to force majeure** = **لا يسأل أي من الطرفين عن عدم التنفيذ بسبب القوة القاهرة**.",
+    "**Neither party** = **لا أحد من الطرفين**. **Due to** = **بسبب**."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "Force majeure تعني:",
+   "options": [
+    "القوة القاهرة",
+    "سلطة الأغلبية",
+    "القوة الكبرى",
+    "قوة العمل"
+   ],
+   "answer": 0,
+   "why": "مصطلح فرنسي معناه القاهرة: ظرف طارئ لا يمكن دفعه."
+  },
+  {
+   "type": "mcq",
+   "q": "Neither party shall be liable تعني:",
+   "options": [
+    "قد يسأل أحد الطرفين",
+    "يسأل الطرفان معًا",
+    "يسأل الطرف الآخر فقط",
+    "لا يسأل أي من الطرفين"
+   ],
+   "answer": 3,
+   "why": "neither = لا أي من (اثنين) والنفي ينتقل لكل الجملة."
+  },
+  {
+   "type": "lesson",
+   "title": "تحديد المسؤولية",
+   "body": [
+    "**Gross negligence** = **خطأ جسيم**. **Wilful misconduct** = **تعمد الإخلال / سوء سلوك متعمد**. **Limitation of liability** = **تحديد المسؤولية**.",
+    "**To the maximum extent permitted by law** = **إلى أقصى حد يسمح به القانون**.",
+    "**The Lessor's liability shall not exceed the amount of rent paid, except in cases of gross negligence or wilful misconduct** = **لا تتجاوز مسؤولية المؤجر مبلغ الأجرة المدفوعة، إلا في حالات الخطأ الجسيم أو الغش أو التعمد**."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "Gross negligence تعني:",
+   "options": [
+    "خطأ جسيم",
+    "إهمال إجمالي",
+    "إهمال في الوزن",
+    "سلوك مشين فقط"
+   ],
+   "answer": 0,
+   "why": "gross في القانون = جسيم، مش إجمالي."
+  },
+  {
+   "type": "mcq",
+   "q": "To the maximum extent permitted by law تعني:",
+   "options": [
+    "إلى أقصى حد يسمح به القانون",
+    "لحد ما يريد الطرفان",
+    "مع تجاهل القانون",
+    "بحد أدنى يقرره القانون"
+   ],
+   "answer": 0,
+   "why": "maximum extent = أقصى حد. permitted by law = يسمح به القانون."
+  },
+  {
+   "type": "translate",
+   "title": "مهمة الترجمة",
+   "prompt": "لا يسأل أي من الطرفين عن عدم تنفيذ التزاماته بسبب القوة القاهرة.",
+   "direction": "ar-en",
+   "hint": "فكّر: لا يسأل أي من الطرفين = Neither party",
+   "model": "Neither party shall be liable for any failure to perform its obligations due to force majeure.",
+   "checks": [
+    {
+     "label": "Neither party",
+     "any": [
+      "neither party"
+     ]
+    },
+    {
+     "label": "shall be liable",
+     "any": [
+      "shall be liable",
+      "shall be responsible",
+      "shall be held liable",
+      "shall be held responsible"
+     ]
+    },
+    {
+     "label": "failure to perform",
+     "any": [
+      "failure to perform",
+      "failure to fulfil",
+      "failure to fulfill",
+      "failure to carry out",
+      "non-performance",
+      "non performance"
+     ]
+    },
+    {
+     "label": "its obligations",
+     "any": [
+      "obligations"
+     ]
+    },
+    {
+     "label": "due to / by reason of force majeure",
+     "any": [
+      "due to force majeure",
+      "by reason of force majeure",
+      "because of force majeure",
+      "as a result of force majeure",
+      "owing to force majeure",
+      "due to a force majeure",
+      "due to an event of force majeure"
+     ]
+    }
+   ],
+   "why": "neither party للنفي عن الطرفين، shall be liable = يسأل، due to = بسبب."
+  }
+ ]
+}

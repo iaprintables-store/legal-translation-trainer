@@ -1,0 +1,186 @@
+{
+ "day": 5,
+ "title": "عقد الوكالة والتفويض",
+ "steps": [
+  {
+   "type": "lesson",
+   "title": "الموكِّل والوكيل والتوكيل",
+   "body": [
+    "**Principal** = **الموكِّل**. **Agent** = **الوكيل**. **Power of Attorney** = **توكيل / وكالة**.",
+    "**Attorney-in-fact** مش محامي. معناها **الوكيل بموجب توكيل**. و**attorney** وحدها ممكن تعني محامي في الأمريكي.",
+    "**On behalf of** = **نيابة عن**."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "Power of Attorney تعني:",
+   "options": [
+    "سلطة القاضي",
+    "توكيل (وكالة)",
+    "قوة المحامي",
+    "شهادة محاماة"
+   ],
+   "answer": 1,
+   "why": "POA هو مستند الوكالة اللي بيدّي سلطة التصرف نيابة عن الموكل."
+  },
+  {
+   "type": "mcq",
+   "q": "ترجم: يتصرف الوكيل نيابة عن الموكل.",
+   "options": [
+    "The Agent acts behind the Principal.",
+    "The Principal shall act on behalf of the Agent.",
+    "The Agent may act perhaps for the Principal.",
+    "The Agent shall act on behalf of the Principal."
+   ],
+   "answer": 3,
+   "why": "on behalf of = نيابة عن. الوكيل هو اللي بيتصرف نيابة عن الموكل."
+  },
+  {
+   "type": "lesson",
+   "title": "حدود الوكالة",
+   "body": [
+    "**Scope of authority** = **حدود الوكالة / نطاق السلطة**. **Within the scope** = **في حدود**. **Exceed** = **يتجاوز**.",
+    "**The Agent shall act within the scope of the authority granted under this Power of Attorney** = **يلتزم الوكيل بالتصرف في حدود السلطة الممنوحة له بموجب هذا التوكيل**.",
+    "**Special** power = وكالة **خاصة** (تصرف محدد). **General** power = وكالة **عامة** (إدارة عامة)."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "Within the scope of authority تعني:",
+   "options": [
+    "في حدود السلطة الممنوحة",
+    "خارج نطاق السلطة",
+    "بسلطة مطلقة",
+    "بدون سلطة"
+   ],
+   "answer": 0,
+   "why": "within = داخل / في حدود. أي تصرف خارجها بيبقى exceeding the authority."
+  },
+  {
+   "type": "mcq",
+   "q": "General power of attorney تعني:",
+   "options": [
+    "وكالة عامة",
+    "وكالة مؤقتة",
+    "وكالة قضائية فقط",
+    "وكالة بالإنابة"
+   ],
+   "answer": 0,
+   "why": "general = عامة (إدارة كل الشؤون أو معظمها). special = خاصة بتصرف محدد."
+  },
+  {
+   "type": "lesson",
+   "title": "واجب الأمانة وتعارض المصالح",
+   "body": [
+    "**Fiduciary duty** = **واجب الأمانة**. **Conflict of interest** = **تعارض المصالح**. **Act in good faith** = **يتصرف بحسن نية**.",
+    "**The Agent shall avoid any conflict of interest and shall act in good faith** = **يلتزم الوكيل بتجنب أي تعارض في المصالح وبالتصرف بحسن نية**."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "Conflict of interest تعني:",
+   "options": [
+    "صراع مسلح",
+    "نزاع على الفوائد",
+    "اختلاف رأي",
+    "تعارض المصالح"
+   ],
+   "answer": 3,
+   "why": "interest هنا مصلحة، مش فوائد بنكية."
+  },
+  {
+   "type": "mcq",
+   "q": "In good faith تعني:",
+   "options": [
+    "بإيمان صالح",
+    "بحسن نية",
+    "بوجه حسن",
+    "في وقت جيد"
+   ],
+   "answer": 1,
+   "why": "good faith مبدأ قانوني معروف: حسن النية."
+  },
+  {
+   "type": "lesson",
+   "title": "الإجازة والعزل",
+   "body": [
+    "**Ratify** = **يُجيز** (يقر تصرفًا جرى بدون تفويض كافٍ). **Revoke** = **يلغي الوكالة / يعزل**. **Authorize** = **يفوّض / يخوّل**.",
+    "**The Principal may revoke this Power of Attorney at any time by written notice to the Agent** = **يجوز للموكل إنهاء هذا التوكيل في أي وقت بإخطار كتابي للوكيل**."
+   ]
+  },
+  {
+   "type": "mcq",
+   "q": "ترجم: يجوز للموكل إنهاء الوكالة في أي وقت.",
+   "options": [
+    "The Principal revoked perhaps the authority.",
+    "The Principal shall revoke the Power of Attorney at any time.",
+    "The Agent may revoke the Principal.",
+    "The Principal may revoke the Power of Attorney at any time."
+   ],
+   "answer": 3,
+   "why": "الجواز (له الحق وليس عليه واجب) = may، مش shall. revoke = يلغي التوكيل."
+  },
+  {
+   "type": "mcq",
+   "q": "Ratify تعني:",
+   "options": [
+    "يُجيز تصرفًا سبق",
+    "يُعيد تقييم",
+    "يُصحّح طباعيًا",
+    "يرفض"
+   ],
+   "answer": 0,
+   "why": "ratify = يقر التصرف بأثر رجعي فيصير ملزمًا للموكل."
+  },
+  {
+   "type": "translate",
+   "title": "مهمة الترجمة",
+   "prompt": "يلتزم الوكيل بالتصرف في حدود السلطة الممنوحة له بموجب هذا التوكيل.",
+   "direction": "ar-en",
+   "hint": "فكّر: في حدود = within the scope of",
+   "model": "The Agent shall act within the scope of the authority granted to him under this Power of Attorney.",
+   "checks": [
+    {
+     "label": "The Agent",
+     "any": [
+      "the agent"
+     ]
+    },
+    {
+     "label": "shall act",
+     "any": [
+      "shall act",
+      "shall operate",
+      "shall carry out"
+     ]
+    },
+    {
+     "label": "within the scope of (the) authority",
+     "any": [
+      "within the scope",
+      "within the limits",
+      "within the limit"
+     ]
+    },
+    {
+     "label": "granted",
+     "any": [
+      "granted",
+      "conferred",
+      "given"
+     ]
+    },
+    {
+     "label": "under this Power of Attorney",
+     "any": [
+      "under this power of attorney",
+      "pursuant to this power of attorney",
+      "under this proxy",
+      "under this authorization"
+     ]
+    }
+   ],
+   "why": "shall للإلزام، within the scope للحدود، granted للممنوحة، under لبموجب."
+  }
+ ]
+}

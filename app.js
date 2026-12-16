@@ -17,7 +17,14 @@ function esc(t){return String(t).replace(/[&<>"]/g,function(c){return {'&':'&amp
 function md(t){return esc(t).replace(/\*\*(.+?)\*\*/g,function(_,x){return '<strong class="'+(/[A-Za-z]/.test(x)?'ltr':'')+'">'+x+'</strong>';});}
 function fetchJSON(u){return fetch(u).then(function(r){if(!r.ok)throw new Error(u);return r.json();});}
 function getDay(f){if(dayCache[f])return Promise.resolve(dayCache[f]);return fetchJSON(f).then(function(d){dayCache[f]=d;return d;});}
-function header(){return '<header class="top"><h1>ترجمة قانونية</h1><span class="streak">🔥 '+streak()+' يوم</span></header>';}
+function streakLabel(n){
+  if(n<=0)return 'ابدأ سلسلتك اليوم';
+  if(n===1)return 'يوم واحد متتالي';
+  if(n===2)return 'يومان متتاليان';
+  if(n<=10)return n+' أيام متتالية';
+  return n+' يومًا متتاليًا';
+}
+function header(){return '<header class="top"><h1>ترجمة قانونية</h1><span class="streak'+(streak()>0?' on':'')+'">'+streakLabel(streak())+'</span></header>';}
 
 function home(){
   var doneN=Object.keys(st.done).length;
@@ -28,7 +35,7 @@ function home(){
   var h=header();
   h+='<div class="card"><div class="muted">رحلة الـ'+index.totalDays+' يوم</div><div class="bar"><i style="width:'+Math.round(doneN/index.totalDays*100)+'%"></i></div><div class="muted">خلصت '+doneN+' من '+index.totalDays+'</div><div class="days">'+dots+'</div></div>';
   if(next){h+='<div class="card"><span class="tag">درس النهاردة · يوم '+next.day+'</span><h2>'+esc(next.title)+'</h2><div class="muted">خطوات قصيرة، سؤال واحد في المرة، وتصحيح فوري.</div><button class="btn" id="go">ابدأ درس اليوم</button></div>';}
-  else{h+='<div class="card center"><div class="big">🎉</div><h2>خلصت كل الدروس المتاحة</h2><div class="muted">الأيام الجاية بتتضاف قريب. تقدر تعيد أي يوم.</div></div>';}
+  else{h+='<div class="card center"><div class="big"><span class="badge">&#10003;</span></div><h2>خلصت كل الدروس المتاحة</h2><div class="muted">الأيام الجاية بتتضاف قريب. تقدر تعيد أي يوم.</div></div>';}
   if(st.mistakes.length){h+='<div class="card"><h2>مراجعة الأخطاء</h2><div class="muted">عندك '+st.mistakes.length+' سؤال غلطت فيه قبل كده.</div><button class="btn alt" id="rev">راجع أخطائي</button></div>';}
   var done=index.days.filter(function(d){return st.done[d.day];});
   if(done.length){h+='<div class="card"><div class="muted">إعادة يوم سابق</div>'+done.map(function(d){return '<button class="btn alt" data-redo="'+d.day+'">يوم '+d.day+': '+esc(d.title)+'</button>';}).join('')+'</div>';}
@@ -63,7 +70,7 @@ function render(){
   renderStep(list[S.i],pct,S.phase==='retry'?'تصحيح الأخطاء':'');
 }
 function renderRetryIntro(){
-  app.innerHTML=header()+bar(100)+'<div class="card center"><div class="big">🔁</div><h2>مراجعة الأخطاء</h2><div class="muted">هنعيد الأسئلة اللي غلطت فيها قبل ما نقفل اليوم.</div><button class="btn" id="n">يلا</button></div>';
+  app.innerHTML=header()+bar(100)+'<div class="card center"><div class="big"><span class="badge">&#8635;</span></div><h2>مراجعة الأخطاء</h2><div class="muted">هنعيد الأسئلة اللي غلطت فيها قبل ما نقفل اليوم.</div><button class="btn" id="n">يلا</button></div>';
   document.getElementById('n').onclick=function(){S.retryIntro=false;render();};document.getElementById('quit').onclick=home;
 }
 function renderStep(step,pct,tagTxt){
@@ -72,19 +79,20 @@ function renderStep(step,pct,tagTxt){
     h+='<div class="card lesson"><span class="tag">شرح</span><h2>'+md(step.title)+'</h2>'+step.body.map(function(p){return '<p>'+md(p)+'</p>';}).join('')+'</div><button class="btn" id="n">فهمت، كمّل</button>';
     app.innerHTML=h;document.getElementById('n').onclick=next;
   }else if(step.type==='mcq'){
-    h+='<div class="card"><span class="tag'+(tagTxt?' rev':'')+'">'+(tagTxt||'سؤال')+'</span><div class="q">'+md(step.q)+'</div><div id="opts">'+step.options.map(function(o,i){return '<button class="opt" data-i="'+i+'"><span class="'+(/^[\x00-\x7F]+$/.test(o)?'en':'')+'">'+esc(o)+'</span></button>';}).join('')+'</div><div id="fb"></div></div><div id="nx"></div>';
+    h+='<div class="card"><span class="tag'+(tagTxt?' rev':'')+'">'+(tagTxt||'سؤال')+'</span><div class="q">'+md(step.q)+'</div><div id="opts">'+shuffle(step.options.map(function(o,i){return [o,i];})).map(function(p){var o=p[0],i=p[1];return '<button class="opt" data-i="'+i+'"><span class="'+(/^[\x00-\x7F]+$/.test(o)?'en':'')+'">'+esc(o)+'</span></button>';}).join('')+'</div><div id="fb"></div></div><div id="nx"></div>';
     app.innerHTML=h;
     Array.prototype.forEach.call(app.querySelectorAll('.opt'),function(b){b.onclick=function(){answer(step,+b.getAttribute('data-i'));};});
   }else{
-    h+='<div class="card"><span class="tag">مهمة ترجمة</span><div class="q">ترجم للإنجليزي:</div><p class="q" style="font-weight:600">'+esc(step.prompt)+'</p><div class="muted">'+esc(step.hint||'')+'</div><textarea id="ta" placeholder="Write your translation here" spellcheck="false" autocapitalize="sentences"></textarea><div id="fb"></div></div><div id="nx"><button class="btn" id="chk">صحّح</button></div>';
+    h+='<div class="card"><span class="tag">مهمة ترجمة</span><div class="q">'+(step.direction==='en-ar'?'ترجم للعربي:':'ترجم للإنجليزي:')+'</div><p class="q'+(step.direction==='en-ar'?' ltr':'')+'" style="font-weight:600">'+esc(step.prompt)+'</p><div class="muted">'+esc(step.hint||'')+'</div><textarea id="ta" '+(step.direction==='en-ar'?'dir="rtl" class="rtl" placeholder="اكتب ترجمتك هنا"':'placeholder="Write your translation here" autocapitalize="sentences"')+' spellcheck="false"></textarea><div id="fb"></div></div><div id="nx"><button class="btn" id="chk">صحّح</button></div>';
     app.innerHTML=h;document.getElementById('chk').onclick=function(){correct(step);};
   }
   document.getElementById('quit').onclick=home;window.scrollTo(0,0);
 }
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
 function lockAnswered(){Array.prototype.forEach.call(app.querySelectorAll('.opt'),function(b){b.disabled=true;});}
 function answer(step,i){
   var ok=i===step.answer;lockAnswered();
-  var bs=app.querySelectorAll('.opt');bs[step.answer].classList.add('ok');if(!ok)bs[i].classList.add('no');
+  Array.prototype.forEach.call(app.querySelectorAll('.opt'),function(b){var k=+b.getAttribute('data-i');if(k===step.answer)b.classList.add('ok');else if(k===i)b.classList.add('no');});
   document.getElementById('fb').innerHTML='<div class="fb '+(ok?'ok':'no')+'"><b>'+(ok?'✓ صح':'✗ غلط')+'</b>'+md(step.why)+'</div>';
   record(step,ok);
   document.getElementById('nx').innerHTML='<button class="btn" id="n">التالي</button>';document.getElementById('n').onclick=next;
@@ -98,15 +106,15 @@ function record(step,ok){
   else{ st.mistakes.push({day:r.day,idx:r.idx}); if(S.mode==='day'&&S.phase==='main')S.wrong.push(r.idx); else if(S.mode==='review')S.wrong.push(r.idx); }
   save(st);
 }
-function norm(t){return t.toLowerCase().replace(/[’']/g,"'").replace(/\s+/g,' ');}
+function norm(t){return t.toLowerCase().replace(/[\u064B-\u0652\u0640]/g,'').replace(/[’']/g,"'").replace(/\s+/g,' ');}
 function correct(step){
   var v=norm(document.getElementById('ta').value);
   if(v.replace(/\s/g,'').length<3){document.getElementById('fb').innerHTML='<div class="fb no">اكتب ترجمتك الأول.</div>';return;}
   document.getElementById('ta').disabled=true;
-  var res=step.checks.map(function(c){return {l:c.label,ok:c.any.some(function(a){return v.indexOf(a)>-1;})};});
+  var res=step.checks.map(function(c){return {l:c.label,ok:c.any.some(function(a){return v.indexOf(norm(a))>-1;})};});
   var good=res.filter(function(r){return r.ok;}).length;
   var fb='<div class="fb '+(good===res.length?'ok':'no')+'"><b>'+(good===res.length?'✓ ممتاز، كل العناصر موجودة':'عندك '+good+' من '+res.length+' عناصر')+'</b>'+md(step.why)+'</div>';
-  fb+='<ul class="chk">'+res.map(function(r){return '<li>'+(r.ok?'✅':'⚠️')+' <span class="ltr">'+esc(r.l)+'</span></li>';}).join('')+'</ul><div class="muted">الترجمة النموذجية:</div><div class="model">'+esc(step.model)+'</div><div class="muted">مفيش ترجمة واحدة صح. لو صياغتك مختلفة بس نقلت نفس الأثر، تمام.</div>';
+  fb+='<ul class="chk">'+res.map(function(r){return '<li>'+(r.ok?'<span class="mk ok">&#10003;</span>':'<span class="mk no">!</span>')+' <span class="ltr">'+esc(r.l)+'</span></li>';}).join('')+'</ul><div class="muted">الترجمة النموذجية:</div><div class="model'+(step.direction==='en-ar'?' ar':'')+'">'+esc(step.model)+'</div><div class="muted">مفيش ترجمة واحدة صح. لو صياغتك مختلفة بس نقلت نفس الأثر، تمام.</div>';
   document.getElementById('fb').innerHTML=fb;
   document.getElementById('nx').innerHTML='<button class="btn" id="n">خلصت اليوم</button>';document.getElementById('n').onclick=next;
   S.tgood=good===res.length;
@@ -118,11 +126,11 @@ function finishDay(){
   if(st.dates.indexOf(today())<0)st.dates.push(today());
   save(st);
   var pct=S.total?Math.round(S.right/S.total*100):100;
-  app.innerHTML=header()+'<div class="card center"><div class="big">🎉</div><h2>خلّصت يوم '+S.meta.day+'</h2><div class="muted">أجبت صح من أول مرة على '+S.right+' من '+S.total+' سؤال ('+pct+'%)</div><div class="muted">السلسلة: '+streak()+' يوم</div></div>'+(st.mistakes.length?'<button class="btn alt" id="rv">راجع أخطائي ('+st.mistakes.length+')</button>':'')+'<button class="btn" id="h">الرئيسية</button>';
+  app.innerHTML=header()+'<div class="card center"><div class="big"><span class="badge">&#10003;</span></div><h2>خلّصت يوم '+S.meta.day+'</h2><div class="muted">أجبت صح من أول مرة على '+S.right+' من '+S.total+' سؤال ('+pct+'%)</div><div class="muted">السلسلة: '+streakLabel(streak())+'</div></div>'+(st.mistakes.length?'<button class="btn alt" id="rv">راجع أخطائي ('+st.mistakes.length+')</button>':'')+'<button class="btn" id="h">الرئيسية</button>';
   document.getElementById('h').onclick=home;var rv=document.getElementById('rv');if(rv)rv.onclick=startReview;
 }
 function finishReview(){
-  app.innerHTML=header()+'<div class="card center"><div class="big">'+(S.wrong.length?'💪':'✅')+'</div><h2>خلصت المراجعة</h2><div class="muted">صح: '+S.right+' · لسه محتاج مراجعة: '+S.wrong.length+'</div></div><button class="btn" id="h">الرئيسية</button>';
+  app.innerHTML=header()+'<div class="card center"><div class="big"><span class="badge">'+(S.wrong.length?'&#8635;':'&#10003;')+'</span></div><h2>خلصت المراجعة</h2><div class="muted">صح: '+S.right+' · لسه محتاج مراجعة: '+S.wrong.length+'</div></div><button class="btn" id="h">الرئيسية</button>';
   document.getElementById('h').onclick=home;
 }
 if(S===null&&!window.__noinit){
