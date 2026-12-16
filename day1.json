@@ -1,0 +1,96 @@
+{
+  "day": 1,
+  "title": "نقل الأثر مش نقل الكلمات",
+  "steps": [
+    { "type": "lesson", "title": "الفكرة الأساسية", "body": [
+      "الترجمة القانونية مش ترجمة كلمات. إنت بتنقل **الأثر القانوني**: مين ملتزم بإيه، تجاه مين، وفي أي ظرف.",
+      "لو الجملة المترجمة طلعت سليمة لغويًا بس غيّرت الالتزام (مثلًا خلّت الإلزام احتمال)، تبقى ترجمة غلط حتى لو شكلها حلو.",
+      "السؤال اللي تسأله لنفسك قبل أي جملة: **لو القاضي قرأ النسختين، هيطلع بنفس الحقوق والالتزامات؟**"
+    ] },
+    { "type": "mcq", "q": "إيه أنسب وصف للترجمة القانونية؟", "options": [
+      "نقل كل كلمة بنفس ترتيبها في الجملة الأصلية",
+      "نقل الأثر القانوني (الحقوق والالتزامات) بصياغة سليمة في اللغة الهدف",
+      "تبسيط العبارات القانونية عشان القارئ العادي يفهمها",
+      "نقل المعنى العام بحرية"
+    ], "answer": 1, "why": "المهم إن الحقوق والالتزامات تتنقل زي ما هي. الحرفية والتبسيط الزيادة بيغيّروا الأثر." },
+
+    { "type": "lesson", "title": "shall = يلتزم / يجب على", "body": [
+      "في العقود الإنجليزي، **shall** معناها **إلزام**، مش مستقبل.",
+      "**The Tenant shall pay the rent** = يلتزم المستأجر بسداد الأجرة. مش \"سوف يدفع\".",
+      "للإذن استخدم **may** (يجوز له). وللمنع **shall not** أو **may not** (لا يجوز له).",
+      "وفي العربي: \"يلتزم\" أو \"يجب على\" لما تترجم shall."
+    ] },
+    { "type": "mcq", "q": "إيه أنسب ترجمة للجملة: The Tenant shall pay the rent monthly.", "options": [
+      "المستأجر سوف يدفع الأجرة شهريًا",
+      "قد يدفع المستأجر الأجرة شهريًا",
+      "يلتزم المستأجر بسداد الأجرة شهريًا",
+      "يمكن للمستأجر دفع الأجرة شهريًا"
+    ], "answer": 2, "why": "shall بتعبّر عن التزام. \"سوف\" بتخليها مجرد توقع، و\"قد\" و\"يمكن\" بيحولوها لاختيار." },
+    { "type": "mcq", "q": "ترجم للإنجليزي: يلتزم الوكيل بتنفيذ تعليمات الموكل.", "options": [
+      "The Agent may follow the Principal's instructions.",
+      "The Agent shall comply with the Principal's instructions.",
+      "The Agent will perhaps follow the Principal's instructions.",
+      "The Agent can follow the Principal's instructions."
+    ], "answer": 1, "why": "الإلزام بيتنقل بـ shall. may وcan معناهم إذن أو قدرة مش التزام." },
+
+    { "type": "lesson", "title": "under this Contract = بموجب هذا العقد", "body": [
+      "**under this Contract** معناها **بموجب هذا العقد** أو **وفقًا لهذا العقد**.",
+      "**تحت هذا العقد** ترجمة حرفية بتبان غريبة وغير قانونية.",
+      "نفس الفكرة مع: **pursuant to** (عملاً بـ / وفقًا لـ) و**in accordance with** (طبقًا لـ)."
+    ] },
+    { "type": "mcq", "q": "إيه أنسب ترجمة لـ: The Seller shall deliver the goods under this Contract.", "options": [
+      "يسلّم البائع البضاعة تحت هذا العقد",
+      "يلتزم البائع بتسليم البضاعة بموجب هذا العقد",
+      "سوف يسلم البائع البضاعة في هذا العقد",
+      "قد يسلم البائع البضاعة طبقًا لهذا العقد"
+    ], "answer": 1, "why": "\"بموجب\" هي المقابل القانوني الصحيح لـ under، و\"يلتزم\" بتنقل shall." },
+
+    { "type": "lesson", "title": "Lessor / Lessee و Principal / Agent", "body": [
+      "**Lessor** = المؤجِّر (اللي بيدّي العين بالإيجار). **Lessee** = المستأجِر (اللي بياخدها). تلميح: النهاية **or** للي بيعمل الفعل، و**ee** للي بيستقبله.",
+      "**Principal** = الموكِّل (اللي بيدّي الوكالة). **Agent** = الوكيل (اللي بينفّذ).",
+      "تنبيه: في القروض **principal** معناها أصل الدين. السياق هو اللي يحدد."
+    ] },
+    { "type": "mcq", "q": "في عقد الإيجار، Lessor تعني:", "options": [
+      "المستأجر",
+      "المؤجر",
+      "الكفيل",
+      "السمسار"
+    ], "answer": 1, "why": "Lessor هو اللي بيؤجّر العين (المؤجر). Lessee هو اللي بياخدها بالإيجار (المستأجر)." },
+    { "type": "mcq", "q": "في عقد الوكالة، Principal تعني:", "options": [
+      "الوكيل",
+      "الشاهد",
+      "الموكِّل",
+      "المدير المالي"
+    ], "answer": 2, "why": "Principal هو صاحب الأمر اللي بيوكّل. Agent هو الوكيل اللي بيتصرف نيابة عنه." },
+
+    { "type": "lesson", "title": "acknowledge و declare", "body": [
+      "**acknowledges** = **يُقرّ** بواقعة أو بحق (اعتراف وقبول بحاجة حصلت).",
+      "**declares** = **يُصرّح** أو **يُعلن** (بيان بيعلنه الطرف).",
+      "الصيغة الأشهر في العقود: **يقرّ الطرف الأول بأنه استلم...** = The First Party acknowledges that it has received..."
+    ] },
+    { "type": "mcq", "q": "إيه أنسب ترجمة لـ: يقر المستأجر بأنه استلم العين المؤجرة بحالة جيدة.", "options": [
+      "The Lessee declares to rent the premises in good condition.",
+      "The Lessee acknowledges that he has received the leased premises in good condition.",
+      "The Lessor shall receive the premises in good condition.",
+      "The Lessee may receive the leased premises in good condition."
+    ], "answer": 1, "why": "\"يقر\" هنا إقرار بواقعة حصلت (استلم)، يعني acknowledges. والمستأجر هو Lessee مش Lessor." },
+    { "type": "mcq", "q": "إيه الأنسب لجملة تقرّ بواقعة حصلت فعلًا (مثلًا استلام مبلغ)؟", "options": [
+      "acknowledges",
+      "shall",
+      "may",
+      "pursuant to"
+    ], "answer": 0, "why": "acknowledges هي فعل الإقرار بواقعة. shall التزام، may إذن، وpursuant to معناها بموجب." },
+
+    { "type": "translate", "title": "مهمة الترجمة", "prompt": "يلتزم المستأجر بسداد الأجرة في أول كل شهر بموجب هذا العقد.", "direction": "ar-en",
+      "hint": "فكّر: مين ملتزم؟ إيه الالتزام؟ وإيه المرجع؟",
+      "model": "The Lessee shall pay the rent at the beginning of each month under this Contract.",
+      "checks": [
+        { "label": "The Lessee (أو The Tenant) للمستأجر", "any": ["lessee", "tenant"] },
+        { "label": "shall بدل will", "any": ["shall"] },
+        { "label": "pay the rent", "any": ["pay the rent", "pay rent", "payment of the rent"] },
+        { "label": "beginning of each month / first of every month", "any": ["beginning of each month", "beginning of every month", "first day of each month", "first day of every month", "first of each month", "first of every month", "start of each month", "start of every month", "beginning of the month", "start of the month"] },
+        { "label": "under / pursuant to this Contract", "any": ["under this contract", "pursuant to this contract", "in accordance with this contract"] }
+      ],
+      "why": "المطلوب: shall لنقل الإلزام (مش will اللي معناها توقع)، وunder this Contract لنقل \"بموجب هذا العقد\"." }
+  ]
+}
